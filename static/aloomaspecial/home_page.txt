@@ -1,0 +1,49 @@
+    <br><br><br><br>
+    <div class="containeralooma" id="contact">
+        <section class="boxalooma">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="template4 h2alooma" style="margin-left: 400px;">Frequently Asked Questions in USA</h2>
+                <h4 class="template4 palooma">What is the difference between a "ton" and a "cubic yard"?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">A cubic yard is a measure of volume (space), like the cargo bed of a truck. A ton is a measure of weight. Your roll off rental has a specific volume (e.g., 20 cubic yards), but your price also includes a certain weight allowance in tons, because landfills charge for disposal by weight.</p>
+                <h4 class="template4 palooma">Can I mix different types of debris, like wood from a renovation and old furniture from a cleanout?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Yes, for most general projects, you can mix a wide variety of non-hazardous materials. The main exception is very heavy, dense materials like concrete, asphalt, or large amounts of soil, which require a dedicated heavy debris dumpster in USA.</p>
+                <h4 class="template4 palooma">What happens if I fill my dumpster but I'm not done with my project?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Just give us a call! We offer a service called a "swap out" or "dump and return." We'll dispatch a truck to pick up your full roll off container and deliver a fresh, empty one in the same visit, ensuring your project never loses its traction.</p>
+                <h4 class="template4 palooma">I have a brand new driveway. How can I protect it from the dumpster?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">We always recommend that our customers lay down several large sheets of plywood on their driveway where the dumpster will be placed. This simple step acts like a track pad, distributing the weight and preventing the steel wheels from leaving any marks on your surface.</p>
+                <h4 class="template4 palooma">How far in advance do I need to schedule my dumpster rental?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">For planned projects, we recommend booking your roll off dumpster at least 24 to 48 hours in advance. For emergency situations like post-disaster cleanup, we offer same-day service and will get a dumpster to you as quickly as humanly possible.</p>
+                <h4 class="template4 palooma">Do I need to get a permit from my city to rent a dumpster?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">A permit is typically only required if the dumpster must be placed on public property, such as a city street or sidewalk. If the roll off bin rental is placed entirely on your own private property (like your driveway), a permit is usually not necessary.</p>
+                <div class="callalooma mx-auto"><a href="tel:820-218-6680">Click Here To Call Us (820) 218-6680</a></div>
+            </div>
+        </div>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">States In USA</h2>
+        <div class="row">
+            aloomaidallfotter
+        </div>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">Most popular cities we serve</h2>
+        <div class="row">
+            aloomaidallfottecity
+        </div>
+        </section>
+    </div>
